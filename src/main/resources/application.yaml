@@ -1,0 +1,18 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: api-gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          discovery:
+            locator:
+              enabled: true   # automatically discovers services from Eureka
+
+eureka:
+  client:
+    service-url:
+      defaultZone: http://localhost:8760/eureka/
